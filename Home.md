@@ -4,7 +4,7 @@
 
 ## Table of contents
 
-* [Install git](/Install-Git)
+* [Install git](Install-Git)
 * [Setting up git](#setting-up-git)
 * [Applying colour to git ](#applying-colour-to-git)
 * [Initializing a repository in an existing directory](#initializing-a-repository-in-an-existing-directory)
